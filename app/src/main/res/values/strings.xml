@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Umum -->
+    <string name="app_name">HIBERNET</string>
+    <string name="app_subtitle">Ultra Hotspot &amp; Hemat Baterai</string>
+    <string name="value_active">Aktif</string>
+    <string name="value_inactive">Tidak Aktif</string>
+    <string name="value_unknown">-</string>
+    <string name="dialog_positive">OK</string>
+    <string name="dialog_negative">Batal</string>
+    <string name="toast_activated">Ultra Mode diaktifkan</string>
+    <string name="toast_deactivated">Ultra Mode dinonaktifkan</string>
+
+    <!-- Menu -->
+    <string name="menu_connection">Connection Monitor</string>
+    <string name="menu_battery">Battery Monitor</string>
+    <string name="menu_history">History</string>
+    <string name="menu_settings">Settings</string>
+
+    <!-- Status Ultra Mode -->
+    <string name="status_ready">READY</string>
+    <string name="status_activating">ACTIVATING</string>
+    <string name="status_active">ACTIVE</string>
+    <string name="status_partially">PARTIALLY ACTIVE</string>
+    <string name="status_disconnected">DISCONNECTED</string>
+    <string name="status_error">ERROR</string>
+    <string name="status_ready_desc">Mode normal - siap diaktifkan</string>
+    <string name="status_activating_desc">Menjalankan langkah aktivasi…</string>
+    <string name="status_active_desc">Ultra Hotspot Mode aktif dan terkonfirmasi</string>
+    <string name="status_partial_desc">Mode aktif sebagian - perlu tindakan Anda</string>
+    <string name="status_disconnected_desc">Koneksi internet terputus</string>
+    <string name="status_error_desc">Terjadi kesalahan - coba nonaktifkan lalu aktifkan lagi</string>
+
+    <!-- Tombol & banner dashboard -->
+    <string name="btn_activate">ACTIVATE ULTRA MODE</string>
+    <string name="btn_deactivate">DEACTIVATE ULTRA MODE</string>
+    <string name="btn_processing">MEMPROSES…</string>
+    <string name="banner_reminder_text">Ultra Mode tidak aktif. Aktifkan untuk mengoptimalkan penggunaan baterai saat berbagi hotspot.</string>
+    <string name="banner_reminder_start">Aktifkan Sekarang</string>
+    <string name="banner_reminder_dismiss">Tutup</string>
+    <string name="banner_hotspot_text">Hotspot belum berhasil dikonfirmasi aktif. Aplikasi biasa tidak boleh mengaktifkan tethering otomatis - silakan nyalakan lewat Quick Settings atau tombol di bawah.</string>
+    <string name="btn_open_hotspot_settings">Buka Pengaturan Hotspot</string>
+    <string name="btn_hotspot_confirmed">Sudah Aktif</string>
+    <string name="banner_data_text">Mobile data tidak aktif. Nyalakan mobile data lewat Quick Settings atau halaman pengaturan jaringan.</string>
+    <string name="btn_open_data_settings">Buka Pengaturan Data</string>
+    <string name="banner_saver_text">Battery Saver belum aktif. Menyalakannya sangat membantu menekan pemakaian daya.</string>
+    <string name="btn_open_saver_panel">Buka Panel Battery Saver</string>
+    <string name="dashboard_note">Catatan: mobile data, hotspot, dan NFC tidak dapat diubah otomatis oleh aplikasi (batasan Android tanpa root). HIBERNET hanya memantau dan mengarahkan Anda ke pengaturan yang tepat.</string>
+
+    <!-- Kartu dashboard -->
+    <string name="card_mobile_data">Mobile Data</string>
+    <string name="card_hotspot">Hotspot</string>
+    <string name="card_battery">Baterai</string>
+    <string name="card_devices">Perangkat Terhubung</string>
+    <string name="card_duration">Durasi Mode Aktif</string>
+    <string name="sub_internet_ok">Internet: terverifikasi</string>
+    <string name="sub_internet_not_ok">Internet: belum terverifikasi</string>
+    <string name="hotspot_active_clients">%1$d perangkat terhubung</string>
+    <string name="hotspot_detected">Terdeteksi aktif oleh sistem</string>
+    <string name="hotspot_confirmed">Dikonfirmasi oleh Anda</string>
+    <string name="hotspot_off">Tidak terkonfirmasi</string>
+    <string name="sub_hotspot_ok">Status hotspot terkonfirmasi</string>
+    <string name="sub_hotspot_unconfirmed">Aktifkan hotspot secara manual bila belum menyala</string>
+    <string name="battery_charging">Mengisi daya</string>
+    <string name="battery_discharging">Menggunakan baterai</string>
+    <string name="sub_devices_ok">Terhubung ke hotspot ini</string>
+    <string name="sub_devices_unavailable">Jumlah perangkat tidak tersedia di perangkat ini</string>
+    <string name="clients_none">Tidak ada perangkat terdeteksi</string>
+
+    <!-- Judul halaman -->
+    <string name="title_connection">Connection Monitor</string>
+    <string name="title_battery">Battery Monitor</string>
+    <string name="title_history">History</string>
+    <string name="title_settings">Settings</string>
+
+    <!-- Connection Monitor -->
+    <string name="row_internet">Internet</string>
+    <string name="row_active_network">Jaringan Aktif</string>
+    <string name="row_hotspot_status">Status Hotspot</string>
+    <string name="row_clients">Perangkat Terdeteksi</string>
+    <string name="sub_data_state">Koneksi data: %1$s</string>
+    <string name="data_state_connected">Terhubung</string>
+    <string name="data_state_connecting">Menghubungkan</string>
+    <string name="data_state_suspended">Ditangguhkan</string>
+    <string name="data_state_disconnected">Terputus</string>
+    <string name="internet_validated">Terverifikasi</string>
+    <string name="internet_not_validated">Belum terverifikasi</string>
+    <string name="network_metered">Koneksi terukur (kuota terpakai)</string>
+    <string name="network_not_metered">Koneksi tidak terukur</string>
+    <string name="network_none">Tidak ada jaringan aktif</string>
+    <string name="network_cellular">Data seluler</string>
+    <string name="network_wifi">Wi-Fi</string>
+    <string name="network_other">Lainnya</string>
+    <string name="hotspot_source_clients">Terkonfirmasi: %1$d perangkat terhubung</string>
+    <string name="hotspot_source_system">Terdeteksi oleh sistem (perkiraan)</string>
+    <string name="hotspot_source_user">Dikonfirmasi oleh Anda</string>
+    <string name="hotspot_source_none">Belum terkonfirmasi - aktifkan manual</string>
+    <string name="clients_count">%1$d perangkat</string>
+    <string name="clients_empty_hint">Belum ada perangkat yang terhubung. Jumlah perangkat dideteksi dari tabel ARP (best-effort, khusus Android 10-11).</string>
+    <string name="last_update">Diperbarui: %1$s</string>
+    <string name="btn_refresh">Refresh</string>
+    <string name="btn_open_internet_panel">Panel Internet</string>
+
+    <!-- Battery Monitor -->
+    <string name="health_good">Baik</string>
+    <string name="health_overheat">Overheat</string>
+    <string name="health_dead">Rusak</string>
+    <string name="health_over_voltage">Tegangan berlebih</string>
+    <string name="health_cold">Dingin</string>
+    <string name="health_failure">Kegagalan</string>
+    <string name="health_unknown">Tidak diketahui</string>
+    <string name="low_battery_banner">Baterai rendah. Segera hubungkan pengisi daya agar hotspot tetap stabil.</string>
+    <string name="section_battery_detail">Detail Baterai</string>
+    <string name="battery_saver_label">Battery Saver</string>
+    <string name="saver_on">Aktif</string>
+    <string name="saver_off">Tidak aktif</string>
+    <string name="saver_hint">Android tidak mengizinkan aplikasi menyalakan Battery Saver otomatis. Gunakan panel resmi di samping.</string>
+    <string name="threshold_label">Ambang peringatan baterai rendah: ≤ %1$d%%</string>
+    <string name="battery_note">Jumlah hemat baterai tidak dijanjikan dalam persentase tertentu karena bergantung pada sinyal seluler, tipe perangkat, dan jumlah perangkat yang terhubung.</string>
+
+    <!-- Riwayat -->
+    <string name="history_empty">Belum ada riwayat sesi.\nRiwayat tercatat setelah Anda menonaktifkan Ultra Mode.</string>
+    <string name="history_duration">Durasi: %1$s</string>
+    <string name="history_battery">Baterai: %1$s → %2$s</string>
+    <string name="history_devices">Perangkat terbanyak: %1$d</string>
+
+    <!-- Settings -->
+    <string name="section_battery_warning">Peringatan Baterai</string>
+    <string name="radio_30">30%</string>
+    <string name="radio_20">20%</string>
+    <string name="radio_10">10%</string>
+    <string name="section_behavior">Perilaku Ultra Mode</string>
+    <string name="sw_auto_recovery">Auto Recovery</string>
+    <string name="sw_auto_recovery_desc">Setelah HP restart, pulihkan status Ultra Mode dan tampilkan pengingat. Hotspot tetap harus diaktifkan manual.</string>
+    <string name="sw_notifications">Notification</string>
+    <string name="sw_notifications_desc">Tampilkan notifikasi status monitoring dan peringatan baterai rendah.</string>
+    <string name="sw_saver_guidance">Battery Saver Guidance</string>
+    <string name="sw_saver_guidance_desc">Ingatkan dan arahkan ke panel Battery Saver saat aktivasi.</string>
+    <string name="sw_monitoring">Connection Monitoring</string>
+    <string name="sw_monitoring_desc">Jalankan foreground service monitoring konektivitas dan baterai (hemat CPU, event-based).</string>
+    <string name="sw_bluetooth">Auto-matikan Bluetooth</string>
+    <string name="sw_bluetooth_desc">Matikan Bluetooth saat Ultra Mode aktif dan nyalakan kembali saat dinonaktifkan. Di Android 12+ hanya tersedia panduan manual (batasan Android).</string>
+    <string name="sw_sync">Auto-matikan Sinkronisasi</string>
+    <string name="sw_sync_desc">Matikan sinkronisasi akun (auto-sync) selama Ultra Mode dan pulihkan seperti semula saat berhenti.</string>
+    <string name="sw_start_reminder">Start Mode Reminder</string>
+    <string name="sw_start_reminder_desc">Tampilkan pengingat mengaktifkan Ultra Mode saat aplikasi dibuka.</string>
+    <string name="section_system">Sistem</string>
+    <string name="batt_opt_status_ok">Baterai: sudah dikecualikan dari optimasi</string>
+    <string name="batt_opt_status_no">Baterai: belum dikecualikan dari optimasi</string>
+    <string name="batt_opt_desc">Disarankan agar monitoring tidak dihentikan sistem saat layar mati lama. Permintaan ini opsional dan hanya dijalankan atas persetujuan Anda.</string>
+    <string name="btn_batt_opt">Pengecualian Baterai</string>
+    <string name="btn_notification_settings">Pengaturan Notifikasi</string>
+    <string name="btn_clear_history">Hapus Riwayat</string>
+    <string name="batt_opt_already">HIBERNET sudah dikecualikan dari battery optimization.</string>
+    <string name="cleared_toast">Riwayat dihapus</string>
+    <string name="dialog_clear_title">Hapus riwayat?</string>
+    <string name="dialog_clear_text">Semua riwayat sesi di perangkat ini akan dihapus permanen. Data tidak dikirim ke mana pun.</string>
+    <string name="section_about">Tentang Aplikasi</string>
+    <string name="btn_about">Tentang</string>
+    <string name="about_title">Tentang HIBERNET</string>
+    <string name="version_label">Versi %1$s</string>
+    <string name="about_message">HIBERNET v%1$s\n\nMengubah smartphone Android menjadi perangkat hotspot khusus dengan konsumsi baterai serendah mungkin.\n\nPrinsip kerja:\n- Memantau mobile data, hotspot, dan baterai secara event-based.\n- Mengurangi pekerjaan latar aplikasi sendiri (tanpa wakelock, tanpa polling berlebihan).\n- Mematikan Bluetooth dan sinkronisasi bila diizinkan, dan memulihkannya saat dinonaktifkan.\n\nBatasan Android tanpa root (jujur):\n- Hotspot dan mobile data harus diaktifkan manual; aplikasi tidak bisa menyalakannya.\n- NFC tidak bisa dimatikan oleh aplikasi; gunakan Quick Settings.\n- Hotspot tidak bisa menyala otomatis setelah restart; aplikasi menampilkan pengingat.\n- Jumlah perangkat terhubung adalah deteksi best-effort via tabel ARP.\n\nPrivasi: semua data hanya tersimpan di perangkat. Tidak ada pengiriman ke server eksternal.</string>
+
+    <!-- Langkah aktivasi -->
+    <string name="step_progress">Langkah %1$d/%2$d - %3$s</string>
+    <string name="step_1_title">Memeriksa status Mobile Data</string>
+    <string name="step_1_ok">Mobile data aktif</string>
+    <string name="step_1_off">Mobile data tidak aktif - nyalakan lewat Quick Settings atau pengaturan jaringan</string>
+    <string name="step_1_airplane">Mode pesawat aktif - matikan mode pesawat terlebih dahulu</string>
+    <string name="step_2_title">Memeriksa status Wi-Fi Hotspot</string>
+    <string name="step_2_ok_clients">Hotspot aktif dan terkonfirmasi (ada perangkat terhubung)</string>
+    <string name="step_2_ok_system">Hotspot terdeteksi oleh sistem (perkiraan)</string>
+    <string name="step_2_ok_user">Hotspot dikonfirmasi oleh Anda</string>
+    <string name="step_2_off">Hotspot belum aktif - aplikasi tidak diizinkan menyalakannya; aktifkan lewat Quick Settings</string>
+    <string name="step_3_title">Memeriksa izin aplikasi</string>
+    <string name="step_3_ok">Semua izin yang dibutuhkan sudah tersedia</string>
+    <string name="step_3_notif_missing">Izin notifikasi (Android 13+) belum diberikan - notifikasi status tidak akan tampil</string>
+    <string name="step_3_battopt_advice">Disarankan mengecualikan aplikasi dari battery optimization agar monitoring stabil</string>
+    <string name="step_4_title">Memeriksa status Battery Saver</string>
+    <string name="step_4_ok">Battery Saver sudah aktif</string>
+    <string name="step_4_advice">Battery Saver belum aktif - Android tidak mengizinkan aplikasi menyalakannya otomatis, gunakan panel resmi</string>
+    <string name="step_5_title">Menerapkan konfigurasi hemat daya</string>
+    <string name="step_5_sync_applied">Sinkronisasi akun dimatikan (dipulihkan saat berhenti)</string>
+    <string name="step_5_sync_already_off">Sinkronisasi memang sudah mati (tidak diubah)</string>
+    <string name="step_5_sync_failed">Gagal mengubah sinkronisasi di perangkat ini</string>
+    <string name="step_5_bt_applied">Bluetooth dimatikan (dipulihkan saat berhenti)</string>
+    <string name="step_5_bt_already_off">Bluetooth memang sudah mati (tidak diubah)</string>
+    <string name="step_5_bt_manual">Bluetooth: Android 12+ tidak mengizinkan aplikasi mematikannya - matikan manual bila perlu</string>
+    <string name="step_5_none">Tidak ada konfigurasi tambahan yang perlu diubah</string>
+    <string name="step_6_title">Menjalankan monitoring service</string>
+    <string name="step_6_ok">Monitoring service berjalan (foreground, hemat CPU)</string>
+    <string name="step_6_failed">Monitoring service gagal dijalankan oleh sistem</string>
+    <string name="step_6_disabled">Monitoring dinonaktifkan di pengaturan</string>
+    <string name="step_7_title">Menyimpan status Ultra Mode</string>
+    <string name="step_7_ok">Status Ultra Mode tersimpan - sesi mulai direkam</string>
+
+    <!-- Notifikasi -->
+    <string name="channel_monitor">HIBERNET Monitoring</string>
+    <string name="channel_monitor_desc">Notifikasi status berjalan Ultra Mode</string>
+    <string name="channel_alert">HIBERNET Peringatan</string>
+    <string name="channel_alert_desc">Peringatan baterai dan pemulihan</string>
+    <string name="notif_monitor_title">HIBERNET - Ultra Mode</string>
+    <string name="notif_monitor_content">Status: %1$s - Baterai: %2$d%% - Perangkat: %3$s</string>
+    <string name="notif_action_deactivate">Nonaktifkan Ultra Mode</string>
+    <string name="notif_low_title">Baterai rendah: %1$d%%</string>
+    <string name="notif_low_text">Hubungkan pengisi daya agar hotspot tetap berjalan stabil.</string>
+    <string name="notif_boot_title">Ultra Mode dipulihkan</string>
+    <string name="notif_boot_text">HIBERNET pulih setelah restart. Ingat: hotspot tidak bisa menyala otomatis - pastikan hotspot sudah aktif lewat Quick Settings.</string>
+    <string name="notif_boot_action_settings">Buka Pengaturan Jaringan</string>
+    <string name="notif_fallback_title">Buka HIBERNET untuk melanjutkan Ultra Mode</string>
+    <string name="notif_fallback_text">Monitoring tidak dapat dijalankan otomatis oleh sistem. Ketuk untuk membuka aplikasi.</string>
+
+    <!-- Deskripsi ikon (aksesibilitas) -->
+    <string name="desc_icon_signal">Ikon sinyal seluler</string>
+    <string name="desc_icon_wifi">Ikon hotspot Wi-Fi</string>
+    <string name="desc_icon_battery">Ikon baterai</string>
+    <string name="desc_icon_devices">Ikon perangkat terhubung</string>
+    <string name="desc_icon_history">Ikon riwayat</string>
+    <string name="desc_icon_warning">Ikon peringatan</string>
+
+    <!-- ================= Device Optimizer (optimasi tingkat perangkat) ================= -->
+    <string name="menu_optimizer">Device Optimizer</string>
+    <string name="title_device_optimizer">Device Optimizer</string>
+    <string name="btn_open_optimizer">OPTIMASI SISTEM &amp; BATERAI</string>
+    <string name="section_optimizer_direct">Kontrol Sistem Langsung</string>
+    <string name="opt_direct_desc">Pengaturan perangkat yang boleh diubah aplikasi tanpa root. Semua perubahan manual di sini berlaku seketika dan tidak diubah lagi oleh HIBERNET.</string>
+    <string name="opt_sync_title">Sinkronisasi Akun (Auto-sync)</string>
+    <string name="opt_bt_title">Bluetooth</string>
+    <string name="opt_turn_on">Nyalakan</string>
+    <string name="opt_turn_off">Matikan</string>
+    <string name="opt_open">Buka</string>
+    <string name="opt_sync_done">Sinkronisasi diubah</string>
+    <string name="opt_sync_failed">Perangkat ini tidak mengizinkan perubahan sinkronisasi</string>
+    <string name="opt_bt_done">Status Bluetooth diubah</string>
+    <string name="opt_bt_failed">Bluetooth tidak dapat diubah dari aplikasi - gunakan Quick Settings</string>
+    <string name="section_optimizer_screen">Layar (Otomatis Saat Ultra Mode)</string>
+    <string name="opt_screen_title">Kecerahan / Timeout Layar</string>
+    <string name="opt_screen_value">Kecerahan: %1$d%% - Timeout: %2$d detik</string>
+    <string name="opt_write_granted">Izin Modify system settings: diberikan - optimasi layar siap diterapkan otomatis</string>
+    <string name="opt_write_missing">Izin Modify system settings belum diberikan - HIBERNET tidak bisa menyentuh kecerahan/timeout</string>
+    <string name="opt_grant_write">Beri Izin Modify System Settings</string>
+    <string name="sw_auto_dim">Redupkan layar saat Ultra Mode</string>
+    <string name="sw_auto_dim_desc">Saat aktivasi, kecerahan diturunkan ke ~40% (maksimal hemat saat layar harus menyala) dan dikembalikan persis seperti semula saat Ultra Mode dinonaktifkan.</string>
+    <string name="sw_auto_timeout">Persingkat timeout layar saat Ultra Mode</string>
+    <string name="sw_auto_timeout_desc">Saat aktivasi, layar mati otomatis setelah 30 detik tanpa sentuhan (dipulihkan saat berhenti). Ini memotong pemborosan daya layar terbesar saat HP dipakai sebagai hotspot.</string>
+    <string name="opt_apply_now">Terapkan Sekarang</string>
+    <string name="opt_restore_now">Kembalikan Semula</string>
+    <string name="opt_screen_needs_write">Butuh izin Modify system settings - buka Device Optimizer untuk memberi izin</string>
+    <string name="opt_dim_done">Kecerahan diturunkan ke hemat</string>
+    <string name="opt_timeout_done">Timeout layar dipersingkat menjadi %1$d detik</string>
+    <string name="opt_screen_applied">Optimasi layar diterapkan</string>
+    <string name="opt_screen_already_ok">Layar sudah dalam kondisi hemat</string>
+    <string name="opt_restore_dim">Kecerahan dikembalikan</string>
+    <string name="opt_restore_timeout">Timeout layar dikembalikan</string>
+    <string name="opt_restore_done">Pengaturan layar dikembalikan seperti semula</string>
+    <string name="opt_restore_none">Tidak ada pengaturan layar yang perlu dikembalikan</string>
+    <string name="section_optimizer_power">Baterai</string>
+    <string name="opt_batt_opt_title">Pengecualian Battery Optimization</string>
+    <string name="batt_opt_status_ok_short">Sudah dikecualikan</string>
+    <string name="batt_opt_status_no_short">Belum dikecualikan</string>
+    <string name="section_optimizer_samsung">Panduan Samsung Android 10</string>
+    <string name="opt_samsung_desc">Fitur Samsung di bawah ini tidak bisa diubah otomatis oleh aplikasi pihak ketiga. Gunakan tombol untuk membuka halamannya, lalu ikuti instruksi singkat.</string>
+    <string name="opt_samsung_power_title">Power Saving Mode</string>
+    <string name="opt_samsung_power_desc">Pilih profil MEDIUM/maximum bila koneksi hotspot tetap stabil - menekan CPU/GPU dan jaringan latar.</string>
+    <string name="opt_samsung_battery_title">Device Care &gt; Baterai</string>
+    <string name="opt_samsung_battery_desc">Lihat pemakaian daya per aplikasi dan matikan aplikasi pemakan baterai terbesar (kecuali hotspot &amp; aplikasi penting).</string>
+    <string name="opt_samsung_adaptive_title">Adaptive Battery</string>
+    <string name="opt_samsung_adaptive_desc">Pastikan Adaptive Battery menyala: membatasi aplikasi jarang dipakai di latar belakang.</string>
+    <string name="opt_samsung_sleeping_title">Sleeping / Deep Sleeping Apps</string>
+    <string name="opt_samsung_sleeping_desc">Di Device Care &gt; Baterai &gt; Batas penggunaan latar belakang, masukkan aplikasi yang tidak penting ke daftar Sleeping/Deep sleeping. JANGAN memasukkan aplikasi sistem jaringan atau HIBERNET.</string>
+    <string name="opt_data_saver_title">Data Saver</string>
+    <string name="opt_data_saver_desc">Mengurangi sinkronisasi data latar belakang aplikasi lain lewat jaringan seluler.</string>
+    <string name="opt_display_title">Layar &amp; Kecerahan</string>
+    <string name="opt_display_desc">Matikan Always On Display, turunkan resolusi/resfresh rate bila tersedia, dan atur kecerahan adaptif.</string>
+    <string name="opt_location_title">Lokasi (GPS)</string>
+    <string name="opt_location_desc">Matikan lokasi bila tidak dipakai - GPS dan pemindaian untuk lokasi memakan daya. Tethering tetap bekerja tanpa lokasi.</string>
+    <string name="opt_nfc_title">NFC</string>
+    <string name="opt_nfc_desc">Matikan NFC bila tidak dipakai (Android tidak mengizinkan aplikasi mematikannya otomatis).</string>
+    <string name="opt_limit_note">Catatan keterbatasan Android 10 tanpa root: HIBERNET tidak dapat menyalakan/mematikan hotspot, mobile data, Battery Saver, atau NFC secara otomatis, dan tidak dapat memaksa aplikasi lain masuk mode tidur. Yang dilakukan di halaman ini hanyalah perubahan resmi yang diizinkan Android dan pintasan ke pengaturan Samsung yang relevan. Proses sistem jaringan (data seluler &amp; tethering) tidak pernah disentuh agar koneksi tetap stabil.</string>
+
+    <!-- Langkah 5 tambahan: optimasi layar -->
+    <string name="step_5_screen_dim">Kecerahan layar diturunkan ke hemat (dipulihkan saat berhenti)</string>
+    <string name="step_5_screen_dim_already">Kecerahan layar sudah rendah (tidak diubah)</string>
+    <string name="step_5_screen_timeout">Timeout layar dipersingkat menjadi %1$d detik (dipulihkan saat berhenti)</string>
+    <string name="step_5_screen_timeout_already">Timeout layar sudah 30 detik atau lebih pendek (tidak diubah)</string>
+    <string name="step_5_screen_needs_write">Optimasi layar dilewati: izin Modify system settings belum diberikan (beri izin di Device Optimizer)</string>
+
+</resources>

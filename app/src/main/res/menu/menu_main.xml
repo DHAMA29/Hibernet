@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_connection"
+        android:title="@string/menu_connection"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_battery"
+        android:title="@string/menu_battery"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_optimizer"
+        android:title="@string/menu_optimizer"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_history"
+        android:title="@string/menu_history"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_settings"
+        android:title="@string/menu_settings"
+        app:showAsAction="never" />
+</menu>

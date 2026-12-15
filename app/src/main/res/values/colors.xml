@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tema gelap HIBERNET: hitam, abu-abu gelap, hijau -->
+    <color name="bg">#0A0B0A</color>
+    <color name="surface">#121511</color>
+    <color name="surface_alt">#1A1E19</color>
+    <color name="stroke">#262B24</color>
+
+    <color name="green">#22C55E</color>
+    <color name="green_dark">#15803D</color>
+    <color name="green_dim">#143024</color>
+
+    <color name="red">#EF4444</color>
+    <color name="yellow">#F5A623</color>
+
+    <color name="text_primary">#E7EAE4</color>
+    <color name="text_secondary">#98A093</color>
+
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+
+    <color name="ic_launcher_background">#0A0B0A</color>
+</resources>

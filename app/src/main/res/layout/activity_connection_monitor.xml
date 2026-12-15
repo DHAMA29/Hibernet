@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg"
+    android:orientation="vertical">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/bg"
+        app:navigationIcon="?attr/homeAsUpIndicator"
+        app:navigationIconTint="@color/text_primary"
+        app:title="@string/title_connection"
+        app:titleTextColor="@color/text_primary" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="24dp">
+
+            <!-- Mobile Data -->
+            <com.google.android.material.card.MaterialCardView
+                style="@style/Widget.Hibernet.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:padding="16dp">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/card_mobile_data"
+                            android:textAppearance="@style/TextAppearance.Hibernet.CardLabel" />
+
+                        <TextView
+                            android:id="@+id/valueMobileData"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/value_inactive"
+                            android:textAppearance="@style/TextAppearance.Hibernet.CardValue" />
+
+                        <TextView
+                            android:id="@+id/subMobileData"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textAppearance="@style/TextAppearance.Hibernet.CardSub" />
+                    </LinearLayout>
+
+                    <View
+                        android:id="@+id/dotMobileData"
+                        style="@style/Widget.Hibernet.StatusDot"
+                        android:layout_width="12dp"
+                        android:layout_height="12dp" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Internet -->
+            <com.google.android.material.card.MaterialCardView
+                style="@style/Widget.Hibernet.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:padding="16dp">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/row_internet"
+                            android:textAppearance="@style/TextAppearance.Hibernet.CardLabel" />
+
+                        <TextView
+                            android:id="@+id/valueInternet"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textAppearance="@style/TextAppearance.Hibernet.CardValue" />
+                    </LinearLayout>
+
+                    <View
+                        android:id="@+id/dotInternet"
+                        style="@style/Widget.Hibernet.StatusDot"
+                        android:layout_width="12dp"
+                        android:layout_height="12dp" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Jaringan aktif -->
+            <com.google.android.material.card.MaterialCardView
+                style="@style/Widget.Hibernet.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/row_active_network"
+                        android:textAppearance="@style/TextAppearance.Hibernet.CardLabel" />
+
+                    <TextView
+                        android:id="@+id/valueNetwork"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textAppearance="@style/TextAppearance.Hibernet.CardValue" />
+
+                    <TextView
+                        android:id="@+id/subNetwork"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textAppearance="@style/TextAppearance.Hibernet.CardSub" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Hotspot -->
+            <com.google.android.material.card.MaterialCardView
+                style="@style/Widget.Hibernet.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:padding="16dp">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/row_hotspot_status"
+                            android:textAppearance="@style/TextAppearance.Hibernet.CardLabel" />
+
+                        <TextView
+                            android:id="@+id/valueHotspotStatus"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textAppearance="@style/TextAppearance.Hibernet.CardValue" />
+
+                        <TextView
+                            android:id="@+id/subHotspotStatus"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textAppearance="@style/TextAppearance.Hibernet.CardSub" />
+                    </LinearLayout>
+
+                    <View
+                        android:id="@+id/dotHotspotStatus"
+                        style="@style/Widget.Hibernet.StatusDot"
+                        android:layout_width="12dp"
+                        android:layout_height="12dp" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Perangkat terdeteksi -->
+            <com.google.android.material.card.MaterialCardView
+                style="@style/Widget.Hibernet.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/row_clients"
+                        android:textAppearance="@style/TextAppearance.Hibernet.CardLabel" />
+
+                    <TextView
+                        android:id="@+id/valueClientCount"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textAppearance="@style/TextAppearance.Hibernet.CardValue" />
+
+                    <TextView
+                        android:id="@+id/textClients"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:fontFamily="monospace"
+                        android:textAppearance="@style/TextAppearance.Hibernet.CardSub"
+                        android:textIsSelectable="true" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Aksi -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:orientation="horizontal">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnRefresh"
+                    style="@style/Widget.Hibernet.TextButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/btn_refresh" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnOpenHotspot"
+                    style="@style/Widget.Hibernet.TextButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/btn_open_hotspot_settings" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnOpenInternetPanel"
+                    style="@style/Widget.Hibernet.TextButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/btn_open_internet_panel" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/textLastUpdate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textAppearance="@style/TextAppearance.Hibernet.CardSub" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
